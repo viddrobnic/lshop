@@ -8,7 +8,7 @@
       nodejs = pkgs.nodejs_26;
       npmDeps = pkgs.fetchNpmDeps {
         inherit src;
-        hash = "sha256-ZFGBHPDRnCzlPNlr8nar6dOe45irLtfPbYFlce1wU2M=";
+        hash = "sha256-WD2sX8oV3t2fqMbUcXRRSWKTFrBe2kXepBtYsjbjhbs=";
       };
       commonArgs = {
         version = "0.1.0";
